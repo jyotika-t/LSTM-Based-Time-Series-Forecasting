@@ -1,0 +1,9 @@
+python>=3.8
+
+numpy>=1.21
+pandas>=1.4
+matplotlib>=3.5
+scikit-learn>=1.0
+
+tensorflow>=2.10
+keras>=2.10
